@@ -1,0 +1,22 @@
+# Environment and secrets
+.env
+.spotify_token.json
+
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Personal Spotify data
+data/
+
+# Temporary backups
+*_backup.py
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
